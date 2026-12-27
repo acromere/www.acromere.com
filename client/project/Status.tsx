@@ -35,7 +35,8 @@ export default function Status() {
         <StatusTag ident='wx.acromere.com' icon={Icon.WEATHER} name='Weather' org='acromere'/>
         <StatusTag ident='www.desertskyrangers.org' icon={Icon.DSR} name='Desert Sky Rangers Website' org='desertskyrangers'/>
         <StatusTag ident='flightdeck' icon={Icon.DSR} name='FlightDeck' org='desertskyrangers'/>
-        <h3>Maven Plugins</h3>
+        <h3>Maven and Plugins</h3>
+        <StatusTag ident='maven' icon={Icon.LOGO} name='Maven'/>
         <StatusTag ident='cameo' icon={Icon.CAMEO} name='Cameo'/>
         <StatusTag ident='curex' icon={Icon.CUREX} name='Curex'/>
         <h3>Other</h3>
